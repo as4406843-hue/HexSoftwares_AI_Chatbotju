@@ -1,4 +1,4 @@
-# Aryan's Final AI Chatbot for Hex Softwares Internship Task 1
+Aryan's Final AI Chatbot for Hex Softwares Internship Task 1
 # Created by Aryan Sharma
 
 from datetime import datetime
@@ -39,4 +39,4 @@ while True:
     elif "what is chatbot" in user_input:
         print("🤖 AryanBot: Chatbot एक computer program है जो इंसानों से बातचीत कर सकता है, जैसे मैं अभी कर रहा हूं।")
     elif "what is nlp" in user_input:
-        print("🤖 AryanBot: NLP यानी Natural Language Processing — जिससे मशीनें इंसानी भाषा समझ
+        print("🤖 AryanBot: NLP यानी Natural Language 
